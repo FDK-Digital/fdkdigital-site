@@ -2,8 +2,7 @@
 export const company = {
   razaoSocial: "FDK EMPREENDIMENTOS LTDA",
   cnpj: "61.580.034/0001-97",
-  endereco: "Fazenda Ipomeia, 1210 · Conj. Hab. Antonio E. Casaroto · Cambé/PR · CEP 86181-597",
-  enderecoLinha: "Fazenda Ipomeia, 1210, Conj. Hab. Antonio E. Casaroto, Cambé/PR, CEP 86181-597",
+  endereco: "Cambé/PR",
   email: "contato@fdkdigital.com.br",
   telefone: "(43) 99696-6462",
   telefoneHref: "tel:+5543996966462",
@@ -12,7 +11,7 @@ export const company = {
 } as const;
 
 /** Frase usada na abertura dos documentos legais. */
-export const identificacaoCompleta = `${company.razaoSocial}, CNPJ ${company.cnpj}, com endereço na ${company.enderecoLinha}`;
+export const identificacaoCompleta = `${company.razaoSocial}, CNPJ ${company.cnpj}, de ${company.endereco}`;
 
 /** Linha de identificação usada nos rodapés. */
 export const assinaturaLegal = `${company.razaoSocial} · CNPJ ${company.cnpj}`;

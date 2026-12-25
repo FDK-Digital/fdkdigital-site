@@ -1,5 +1,7 @@
 # Vídeo do hero: poster e carregamento condicional
 
+> **Este vídeo saiu da Home.** A abertura atual está em [VOO.md](VOO.md). O texto abaixo fica como registro.
+
 O `fdk-hero-motion-silent.mp4` tem **1,51 MB** e era **84% do peso do site**. Era baixado por todo visitante, em qualquer tela, com `preload="auto"` e sem `poster` — então em conexão lenta o hero ficava sem fundo até o download avançar.
 
 ## O que mudou

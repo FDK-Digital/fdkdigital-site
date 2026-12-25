@@ -43,18 +43,9 @@ Canonical e `og:url` por rota:
 
 ## A imagem de compartilhamento
 
-`public/fdk-og.jpg` — **1200×630, 24 KB**, acima do mínimo de 1200×627 que o LinkedIn exige para renderizar o card grande. Por isso o `twitter:card` é `summary_large_image`.
+`public/fdk-og.jpg` — **1200×630**, acima do mínimo de 1200×627 que o LinkedIn exige para renderizar o card grande. Por isso o `twitter:card` é `summary_large_image`.
 
-Não é uma peça de design inventada: é um **quadro do próprio vídeo do hero**, recortado na resolução nativa com a marca centralizada.
-
-```bash
-ffmpeg -ss 5 -i public/fdk-hero-motion-silent.mp4 -frames:v 1 \
-       -vf "crop=1200:630:848:225" -q:v 3 public/fdk-og.jpg
-```
-
-O recorte parte do frame de 1920×1080 — sem reescalar para cima, então não há perda. O orbe FDK fica no centro, e o fundo escuro com a grade dá contexto de marca sem repetir o título, que as plataformas já exibem como texto ao lado da imagem.
-
-**Composição é escolha, não fato.** Testei três enquadramentos antes deste; se preferir outro — a página inteira renderizada, a marca à direita com respiro à esquerda, ou uma peça desenhada do zero — é trocar o arquivo e, se mudar a proporção, os campos `largura` e `altura` em `OG_IMAGE`.
+É a abertura da Home em 1200×630, com a frase principal e o núcleo, sem os papéis. Se a abertura mudar, refaça a imagem.
 
 Antes desta imagem, o `og:image` era o favicon de 256×256 e o card era `summary`: o LinkedIn mostrava apenas uma miniatura pequena.
 

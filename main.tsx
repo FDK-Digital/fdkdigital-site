@@ -6,6 +6,7 @@ import "./app/story.css";
 import "./app/refinements.css";
 import "./app/platform.css";
 import "./app/consent.css";
+import "./app/home/home.css";
 
 const container = document.getElementById("root")!;
 const tree = (
